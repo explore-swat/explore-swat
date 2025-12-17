@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Explore Swat</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, Helvetica, sans-serif;
+      line-height: 1.6;
+      background-color: #f4f4f4;
+    }
+    header {
+      background: url('https://images.unsplash.com/photo-1549880338-65ddcdfd017b') no-repeat center center/cover;
+      color: #fff;
+      height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+    }
+    header h1 {
+      font-size: 3.5rem;
+      margin-bottom: 10px;
+    }
+    header p {
+      font-size: 1.2rem;
+      max-width: 600px;
+      margin: auto;
+    }
+    nav {
+      background: #0a3d2e;
+      color: #fff;
+      padding: 15px;
+      position: sticky;
+      top: 0;
+    }
+    nav ul {
+      list-style: none;
+      display: flex;
+      justify-content: center;
+      padding: 0;
+      margin: 0;
+    }
+    nav ul li {
+      margin: 0 15px;
+    }
+    nav ul li a {
+      color: #fff;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    section {
+      padding: 50px 20px;
+      background: #fff;
+      margin: 20px;
+      border-radius: 8px;
+    }
+    .places {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+    }
+    .card {
+      background: #e9f5f1;
+      padding: 20px;
+      border-radius: 8px;
+    }
+    footer {
+      background: #0a3d2e;
+      color: #fff;
+      text-align: center;
+      padding: 20px;
+      margin-top: 40px;
+    }
+  </style>
+</head>
+<body>
+
+  <nav>
+    <ul>
+      <li><a href="#about">About</a></li>
+      <li><a href="#places">Places</a></li>
+      <li><a href="#culture">Culture</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+
+  <header>
+    <div>
+      <h1>Explore Swat</h1>
+      <p>The Switzerland of Pakistan – Discover breathtaking valleys, rivers, mountains, and rich culture.</p>
+    </div>
+  </header>
+
+  <section id="about">
+    <h2>About Swat</h2>
+    <p>
+      Swat Valley, located in Khyber Pakhtunkhwa, Pakistan, is famous for its stunning landscapes,
+      crystal-clear rivers, green meadows, and snow-capped mountains. It is a perfect destination
+      for nature lovers, adventure seekers, and cultural explorers.
+    </p>
+  </section>
+
+  <section id="places">
+    <h2>Popular Places</h2>
+    <div class="places">
+      <div class="card">
+        <h3>Malam Jabba</h3>
+        <p>Home to Pakistan's famous ski resort, perfect for winter sports and scenic views.</p>
+      </div>
+      <div class="card">
+        <h3>Kalam Valley</h3>
+        <p>Known for lush green valleys, rivers, and access to beautiful alpine lakes.</p>
+      </div>
+      <div class="card">
+        <h3>Mahodand Lake</h3>
+        <p>A stunning lake surrounded by mountains and pine forests.</p>
+      </div>
+      <div class="card">
+        <h3>Fizagat Park</h3>
+        <p>A riverside park near Mingora, ideal for relaxation and family outings.</p>
+      </div>
+    </div>
+  </section>
